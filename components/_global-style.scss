@@ -1,0 +1,14 @@
+body{
+font-family: "Rubik", sans-serif;
+}
+
+.container{
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: var(--sp-10)
+}
+
+.section{
+    display: flex;
+    margin: 10rem auto;
+}

@@ -1,0 +1,50 @@
+:root {
+    /* --- Colors --- */
+    --accent-color: #F53838;
+    --color-white: #ffffff;
+    --color-black: #0B132A;
+    --color-text: #4F5665;
+    --color-grey: #F8F8F8;
+    --color-border: #DDDDDD;
+
+    /* --- Font Sizes --- */
+    --fs-12: 1.2rem;   /* Smallest (labels) */
+    --fs-14: 1.4rem;   /* Small (features) */
+    --fs-15: 1.5rem;
+    --fs-16: 1.6rem;   
+    --fs-17: 1.7rem;   
+    --fs-18: 1.8rem;   /* Large (card titles) */
+    --fs-20: 2rem;
+    --fs-25: 2.5rem;   /* Extra Large (pricing/sub-titles) */
+    --fs-30: 3.0rem;
+    --fs-35: 3.5rem;  /* H2 titles */
+    --fs-50: 5.0rem; /* Main Hero Title */
+
+    --fw-400:400;
+    --fw-500:500;
+    --fw-600:600;
+    --fw-700:700;
+
+    /* --- Spacing (Margins & Paddings) --- */
+    --sp-10: 1rem;   
+    --sp-15: 1.5rem;
+    --sp-20: 2rem;
+    --sp-25: 2.5rem;
+    --sp-30: 3rem;
+    --sp-35: 3.5rem;   
+    --sp-40: 4rem;
+    --sp-50: 5rem;
+    --sp-70: 7rem;
+    --sp-80: 8rem;
+    --sp-100:10rem;   
+    /* --- Border Radius --- */
+    --rd-5: 0.5rem;
+    --rd-10: 1.0rem;   
+    --rd-50: 5.0rem; 
+
+    /* --- Transitions & Shadows --- */
+    --transition: 0.4s ease-in-out;
+    --box-shadow: 20px 50px 50px -30px rgba(0, 0, 0, 0.2);
+    --time-transition:0.5s;
+}
+/* end root*/

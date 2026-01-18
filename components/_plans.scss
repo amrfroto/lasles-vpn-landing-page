@@ -1,0 +1,19 @@
+/* sec-plans*/
+.plans{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.plans-title{
+    font-size: var(--fs-35);
+    margin-bottom:var(--sp-20);
+        display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.plans-desc{
+    font-size: var(--fs-16)
+}
+/*end*/

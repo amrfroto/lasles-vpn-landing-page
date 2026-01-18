@@ -1,0 +1,296 @@
+/*responsive*/
+@media (max-width: 768px) {
+
+    .container {
+        padding: 2rem 1.5rem; 
+        max-width: 100%;
+        margin: 0 auto;
+        display: block; 
+        width: 100%;
+overflow: visible !important;
+    }
+
+    .header, .hero, .stats, .features, .pricing, .footer, .subscribe, .testimonials__container {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        text-align: center !important;
+        width: 100% !important;
+        max-width: 100%;
+        gap: 3rem;
+    }
+
+    .hero__image-container, 
+    .hero__image-container img,
+    .features__img, 
+    .network__map-img,
+    .pricing__cards, 
+    .testimonials-card,
+    .stats__item {
+        width: 100% !important;
+        max-width: 100%;
+        height: auto;
+        padding: 0;
+        margin: 0 auto;
+    }
+
+.header{
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    padding: 2.5rem 2rem;
+}
+
+    .hero__title {
+        font-size: 3rem !important;
+        line-height: 1.2;
+        margin-bottom: 2rem;
+    }
+
+    /* (Navigation) */
+    .navigation__list {
+        display: flex; 
+        flex-wrap: wrap;
+        justify-content: space-between; 
+        align-items: center;
+        gap: 2rem;
+        width: 100%;
+            font-size: 1.8rem;
+    }
+.navigation{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+    .sign {
+        display: none; 
+    }
+
+.logo-bar{
+margin-right: 3rem;
+}
+.logo{
+    width: 3.5rem;
+}
+.title , .title__vpn{
+font-size: 1.8rem;
+}
+
+.hero{
+display: grid !important;
+grid-template-columns: 1fr;
+max-width: 500px;
+row-gap: 5rem;
+margin-bottom: 0;
+}
+.hero__content{
+    grid-column: 1;
+    grid-row: 2;
+place-items: center;
+}
+.hero__image-container{
+    grid-column: 1;
+    grid-row: 1;
+}
+.hero__btn{
+width: 80%;
+}
+
+    .stats__item {
+        border-left: none;
+        border-bottom: 1px solid #EEEFF2;
+        padding: 2rem 0;
+        place-content: center;
+    }
+
+.features__list {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        width: fit-content;
+        margin: 0 auto;
+        gap: 1rem;
+    }
+
+.features__item{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.plans-header{
+    display: flex ;
+    flex-direction: column ;
+    align-items: center ;
+    text-align: center ;
+    width: 100% ;
+margin: 0 auto ;
+    gap: 1.5rem;
+}
+
+.pricing__cards{
+    max-width: 80%;
+    padding: 2rem;
+}
+
+.pricing-feature{
+    display: flex;
+flex: start;
+margin-bottom:1.5rem ;
+}
+
+.network__brands{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.control{
+    margin-bottom: 3rem;
+}
+
+.container-subs {
+        position: absolute;
+        top: 0;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 90%;
+        z-index: 30;
+    }
+
+.subscribe {
+    padding: 2.5rem;
+    border-radius: 1rem;
+     box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+z-index: 10;
+}
+
+.subscribe__text{
+    text-align: center;
+    white-space: normal;
+    h2{
+        font-size: 2rem;
+        line-height: 1.2;
+    }
+}
+    .subscribe__btn {
+        width: 100%;
+        max-width: 250px;
+        display: flex;
+    }
+
+.footer-wrapper {
+ margin-top: 15rem; 
+    padding-top: 10rem;
+    position: relative;
+}
+
+.footer{
+    margin-top:8rem;
+width: 100% !important;
+height: auto;
+}
+
+.footer__brand{
+padding-bottom: 2rem;
+display: grid;
+grid-template-columns: 1fr;
+align-items: center;
+width: 90%;
+
+.logo-bar{
+    grid-column: 1/-1;
+    place-content: center;
+}
+.footer__desc{
+    grid-row: 2;
+}
+.footer__social{
+    grid-row: 3;
+    place-content: center;
+}
+}
+
+.footer__nav{
+gap: 4rem;
+}
+}
+
+@media (min-width:768px) and (max-width:1024px) {
+
+.container{
+    max-width: 100%;
+    margin: 0 auto;
+
+}
+
+.header{
+    max-width: 100%;
+.title{
+    font-size: 1.5rem;
+}
+
+.navigation__list{
+    font-size: 1.3rem;
+    gap: 4rem;
+}
+}
+
+.sign-up-btn{
+width: 10rem;
+height: 4rem;
+}
+
+.sign-in{
+    font-size: 1.2rem;
+}
+.sec-image{
+    max-width: 100%;
+}
+
+.hero__title{
+    font-size: 3rem;
+    line-height: 5rem;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.pricing__cards, .testimonials-card {
+    width: 100% !important; 
+    max-width: 35rem; 
+    margin: 0 auto;
+}
+
+.pricing{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.testimonials-card__header{
+padding: 1.5rem;
+}
+
+.testimonials-card{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.testimonials-card__user-name{
+h4{
+    font-size: 1rem;
+}
+p{
+    font-size: 0.9rem;
+}
+}
+.testimonials-card__rating{
+    font-size:1rem ;
+}
+
+.testimonial-card__text{
+font-size: 1.2rem;
+line-height: 2rem;
+}
+
+}

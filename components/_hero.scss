@@ -1,0 +1,49 @@
+/*hero*/
+h2{
+    font-size: var(--fs-35);
+    font-weight: var(--fw-500);
+    line-height: 5rem;
+}
+
+.hero__title{
+    font-size: var(--fs-50);
+    font-weight: var(--fw-500);
+    line-height: 7rem;
+}
+
+.lasles-vpn{
+    font-weight: var(--fw-700);
+}
+
+.lasles-vpn-pra{
+    font-weight: var(--fw-700);
+}
+.hero__description{
+    font-size: var(--fs-15);
+margin:var(--sp-20) auto ;
+line-height: 3rem;
+}
+
+.hero__btn{
+    margin: var(--sp-40) 0;
+    width: 24rem;
+height: 6rem;
+border-radius: var(--rd-10);
+    background-color: rgb(170, 9, 9);
+    color: var(--color-white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: var(--fs-15);
+    
+&:hover{
+background-color: var(--accent-color);
+transition: 0.4s;
+    }
+}
+
+.hero__image-container{
+max-width:90%;
+padding-left: 8REM;
+}
+/*end hero*/

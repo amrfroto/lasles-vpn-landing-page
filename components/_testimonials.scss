@@ -1,0 +1,124 @@
+/* testimonials*/
+.testimonials{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    max-width:100%;
+}
+
+.testimonials__title{
+font-size: var(--fs-35);
+font-weight: var(--fw-500);
+line-height: 5rem;
+}
+
+.testimonials__desc{
+    font-size: var(--fs-15);
+    line-height: 3rem;
+    margin-top: var(--sp-20)
+}
+
+.testimonials__container{
+    margin-top: var(--sp-80);
+    display: grid;
+max-width: 100%;
+width: 100%;
+    grid-template-columns: repeat(3,1fr);
+    gap: var(--sp-50);
+    flex-wrap: wrap;
+}
+
+.testimonials-card{
+    height: auto;
+    border: solid 2px #DDDDDD;
+border-radius: var(--sp-10);
+box-shadow: var(--box-shadow);
+max-width: 100%;
+&:hover{
+    border: solid 2px var(--accent-color);
+    transition: 1s;
+
+}
+}
+
+.testimonials-card__header{
+    padding: var(--sp-30)
+}
+
+.testimoials-card__user-info {
+    display: flex;
+    align-items: center;
+h4{
+    font-size: var(--fs-18);
+    font-weight: var(--fw-500);
+}
+p{
+    font-size: var(--fs-14);
+    font-weight: var(--fw-400);
+    color:var(--color-text);
+}
+
+}
+
+.testimonials-card__user-name{
+    margin-left: var(--sp-20);
+    line-height: 2.3rem;
+}
+
+.testimonials-card__rating{
+    font-size: var(--fs-18);
+margin-left: auto;    
+font-weight: var(--fw-400);
+}
+
+.testimonial-card__text{
+    font-size: var(--fs-16);
+    margin-top: var(--sp-15);
+    line-height: 3rem;
+
+}
+
+.control{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: var(--sp-80);
+    width: 100%;
+}
+
+.dot{
+    width: 1.5rem;
+    aspect-ratio: 1/1;
+    background-color: #dde0e4;
+    border-radius: 50%;
+    display: inline-block;
+    margin: 0 5px;
+}
+
+.dot.active{
+    background-color: var(--accent-color);
+}
+
+
+.btns{
+display: flex;
+    gap: var(--sp-30)
+}
+
+.btn{
+    width: 5rem;
+    aspect-ratio: 1/1;
+    font-size: var(--fs-30);
+    font-weight: var(--fw-700);
+    color: var(--accent-color);
+    border: solid 2.5px var(--accent-color);
+    border-radius: 50%;
+    &:hover{
+        background-color: var(--accent-color) ;
+    color:var(--color-white);
+    transition: var(--time-transition);
+    }
+}
+/*end testimonials*/
